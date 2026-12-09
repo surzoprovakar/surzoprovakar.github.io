@@ -1,13 +1,11 @@
 main:
-  # - title: "Distributed-to-Centralized: Closing the Loop on Architecture Migration via Unification Refactoring"
-  #   authors: <strong>Provakar Mondal<sup>&dagger;</sup></strong>, Joshua Martin<sup>&dagger;</sup>, and Eli Tilevich
-  #   conference_short: ECOOP
-  #   conference: 40th European Conference on Object-Oriented Programming <strong>(ECOOP)</strong>, 2026.
-  #   pdf: ./assets/papers/mJUniter.pdf
-  #   code: https://zenodo.org/records/19615597
-  #   # slides: ./assets/papers/ER-PI-Slides.pdf
-  #   image: ./assets/img/mJUniter.svg
-  #   notes: Preprint, &dagger; Equal Contribution
+  - title: "Reversing the Trend: Automated Migration from Microservices to Modular Monoliths"
+    authors: <strong>Provakar Mondal</strong>, Joshua Martin, and Eli Tilevich
+    conference_short: SANER
+    conference: 34th IEEE International Conference on Software Analysis, Evolution, and Reengineering <strong>(SANER)</strong>, 2027.
+    pdf: ./assets/papers/micro2mono.pdf
+    code: https://zenodo.org/records/24983333
+    image: ./assets/img/micro2mono.svg
 
   - title: "Automated and Configurable Undo for CRDT-Based Distributed Systems via Metaprogramming"
     authors: <strong>Provakar Mondal</strong> and Eli Tilevich

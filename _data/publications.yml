@@ -2,7 +2,7 @@ main:
   - title: "Reversing the Trend: Automated Migration from Microservices to Modular Monoliths"
     authors: <strong>Provakar Mondal</strong>, Joshua Martin, and Eli Tilevich
     conference_short: SANER
-    conference: 34th IEEE International Conference on Software Analysis, Evolution, and Reengineering <strong>(SANER)</strong>, 2027.
+    conference: 34th International Conference on Software Analysis, Evolution, and Reengineering <strong>(SANER)</strong>, 2027.
     pdf: ./assets/papers/micro2mono.pdf
     code: https://zenodo.org/records/24983333
     image: ./assets/img/micro2mono.svg

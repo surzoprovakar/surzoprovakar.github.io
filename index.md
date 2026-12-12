@@ -22,12 +22,12 @@ I am a final-year PhD Candidate in the Department of Computer Science at <b>Virg
 
 ## Research Interests
 
-- **Distributed Systems:** Data Replication, Middleware, CRDTs, Consistency Models
+- **Distributed Systems:** Middleware, Data Replication, CRDTs
 - **Software Engineering:** Testing, Error Recovery, Refactoring, Interoperability
-- **Systems for ML:** Agentic Workflows, Replicating SLMs, RAG Applications 
+- **Systems for ML:** Agentic Orchestration, RAG Applications 
 
 ## News
-- **[Dec 2026]** Our paper <span style="font-variant: small-caps;">micro2mono</span> got accepted at SANER 2027. &#x1F389;
+- **[Dec 2026]** Our paper <span style="font-variant: small-caps;">Micro2Mono</span> got accepted at SANER 2027. &#x1F389;
 - **[Aug 2026]** Resumed Graduate Application Developer role at VT's TLOS Division.
 - **[Jun 2026]** Our paper <span style="font-variant: small-caps;">camel</span> &#128042; got accepted at JSS 2026. &#x1F389;
 - **[May 2026]** Joined Uber as a PhD SWE Intern, Airports & Travel Team (Summer '26).

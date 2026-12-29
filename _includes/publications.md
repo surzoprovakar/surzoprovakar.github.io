@@ -5,19 +5,13 @@
   left: 16px;
   transform: translateY(-100%);
   padding: 2px 8px;
-  background: #cfe0f5;
-  color: #002D72;
+  background: #008080;
+  color: #ffffff;
   border: 1px solid #8fb2dc;
   border-radius: 2px;
   font-size: 12px;
   font-weight: 600;
   line-height: 1.3;
-}
-.publications ol.bibliography li .links a.btn.btn-doi {
-  background: #008080;
-  color: #fff;
-  border: 1px solid #008080;
-  border-radius: 999px;
 }
 .publications ol.bibliography li .links a.btn.btn-doi:hover {
   background: #006666;
@@ -74,7 +68,7 @@
       <a href="{{ link.slides }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Slides</a>
       {% endif %}
       {% if link.doi %} 
-      <a href="https://doi.org/{{ link.doi }}" class="btn btn-sm z-depth-0 btn-doi" role="button" target="_blank" style="font-size:12px;">DOI</a>
+      <a href="https://doi.org/{{ link.doi }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">DOI</a>
       {% endif %}
       {% if link.badges contains "available" %} 
       <img src="./assets/img/badges/artifacts_available_v1_1.png" class="acm-badge" alt="ACM Artifacts Available" title="ACM Artifacts Available">

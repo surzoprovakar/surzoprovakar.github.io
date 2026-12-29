@@ -3,6 +3,8 @@ main:
     authors: <strong>Provakar Mondal</strong>, Joshua Martin, and Eli Tilevich
     conference_short: SANER
     conference: 34th International Conference on Software Analysis, Evolution, and Reengineering <strong>(SANER)</strong>, 2027.
+    publisher: IEEE
+    # doi: 
     pdf: ./assets/papers/micro2mono.pdf
     code: https://zenodo.org/records/24983333
     image: ./assets/img/micro2mono.svg
@@ -11,6 +13,8 @@ main:
     authors: <strong>Provakar Mondal</strong> and Eli Tilevich
     conference_short: JSS
     conference: Journal of Systems and Software <strong>(JSS)</strong>, Volume 241, 2026.
+    publisher: Elsevier
+    doi: 10.1016/j.jss.2026.112986
     pdf: ./assets/papers/CAMEL_JSS.pdf
     code: https://zenodo.org/records/19228545
     image: ./assets/img/camel.svg
@@ -19,6 +23,8 @@ main:
     authors: <strong>Provakar Mondal</strong> and Eli Tilevich
     conference_short: JPDC
     conference: Journal of Parallel and Distributed Computing <strong>(JPDC)</strong>, Volume 213, 2026.
+    publisher: Elsevier
+    doi: 10.1016/j.jpdc.2026.105263
     pdf: ./assets/papers/BabelRDL.pdf
     code: https://zenodo.org/records/18371279
     image: ./assets/img/BabelRDL.svg
@@ -27,16 +33,21 @@ main:
     authors: <strong>Provakar Mondal</strong> and Eli Tilevich
     conference_short: MIDDLEWARE
     conference: 26th International Middleware Conference <strong>(MIDDLEWARE)</strong>, 2025.
+    publisher: ACM
+    doi: 10.1145/3721462.3730947
     pdf: ./assets/papers/ER-PI.pdf
     code: https://github.com/SoftwareInnovationsLab/ER-PI-Middleware25-Artifact
     slides: ./assets/papers/ER-PI-Slides.pdf
     image: ./assets/img/ER-PI.svg
-    notes: Artifacts Available & Functional
+    # notes: Artifacts Available & Functional
+    badges: [available, functional]
 
   - title: "Toward Thorough and Practical Integration Testing of Replicated Data Systems"
     authors: <strong>Provakar Mondal</strong>
     conference_short: MIDDLEWARE
     conference: 26th International Middleware Conference <strong>(MIDDLEWARE Doctoral Symposium)</strong>, 2025.
+    publisher: ACM
+    doi: 10.1145/3721464.3777426
     pdf: ./assets/papers/Thorough-Testing.pdf
     code: https://github.com/surzoprovakar/Integration-Testing
     slides: /assets/papers/Thorough-Testing-Slides.pdf
@@ -47,6 +58,8 @@ main:
     authors: <strong>Provakar Mondal</strong> and Eli Tilevich
     conference_short: MIDDLEWARE
     conference: 26th International Middleware Conference <strong>(MIDDLEWARE Demos & Posters)</strong>, 2025.
+    publisher: ACM
+    doi: 10.1145/3721464.3777425
     pdf: ./assets/papers/RDL-Integration-Poster.pdf
     code: https://github.com/surzoprovakar/Multilingual-RDL
     image: ./assets/img/RDL-Integration-Poster.svg
@@ -56,6 +69,8 @@ main:
     authors: <strong>Provakar Mondal</strong> and Eli Tilevich
     conference_short: CloudCom
     conference: 14th International Conference on Cloud Computing Technology and Science <strong>(CloudCom)</strong>, 2023.
+    publisher: IEEE
+    doi: 10.1109/CloudCom59040.2023.00047
     pdf: ./assets/papers/CloudCom-23-Auto-Undo.pdf
     code: https://github.com/surzoprovakar/Undo_Script
     slides: /assets/papers/Auto-Undo-Slides.pdf
